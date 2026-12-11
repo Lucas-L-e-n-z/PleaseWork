@@ -1,0 +1,476 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{492BBB22-D3E8-4B24-8198-E78CFD116958}" SchemaVersion="139">
+	<Containers>
+		<WorkUnit Name="Music" ID="{492BBB22-D3E8-4B24-8198-E78CFD116958}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="Stingers" ID="{415005C5-E5E2-4E8A-8498-58821E40DD07}" ShortID="41635201">
+					<ChildrenList>
+						<Segment Name="Gem_Stinger_120bpm" ID="{78CAA02C-7153-48B6-8EE0-8B5A53D549E2}" ShortID="105297829">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="4828.78125"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{12072F67-82D4-4568-90AC-C929E4369267}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{46C6C667-D060-409C-BAF3-FD0452B9976C}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Track Name="Gem_Stinger_120bpm" ID="{91EBC424-0FE9-4925-BFF5-E7B364B0E4E4}" ShortID="885560180">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{46C6C667-D060-409C-BAF3-FD0452B9976C}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<Transition Name="Root" ID="{7B78D658-F507-429B-AFC9-33CAB52AA63B}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+												</Transition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Gem_Stinger_120bpm" ID="{B18A50FC-AD44-4582-B530-FE701D4BC713}">
+											<Language>SFX</Language>
+											<AudioFile>Gem_Stinger_120bpm.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="135554307"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<TrackSequence Name="" ID="{B91C8C59-89F1-416A-8172-000DE1DB8880}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<AudioClip Name="Gem_Stinger_120bpm" ID="{C5F6321F-BB3D-427F-9391-39F9990CDE59}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="4828.78125"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="Gem_Stinger_120bpm" ID="{B18A50FC-AD44-4582-B530-FE701D4BC713}"/>
+														</AudioClip>
+													</ObjectList>
+												</ObjectLists>
+											</TrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</Track>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Cue Name="Entry Cue" ID="{E4E1C00D-3BD6-45A5-8446-620C04DC79BB}"/>
+									<Cue Name="Exit Cue" ID="{2A7C117D-256A-405E-B9A3-DB4F7DF32010}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="1"/>
+										</PropertyList>
+									</Cue>
+								</ObjectList>
+							</ObjectLists>
+						</Segment>
+						<Segment Name="SuperGem_Stinger_120bpm" ID="{2D83AADF-0A9C-4342-89A9-C59E1FDDE588}" ShortID="454464961">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="5000"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{12072F67-82D4-4568-90AC-C929E4369267}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{46C6C667-D060-409C-BAF3-FD0452B9976C}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Track Name="SuperGem_Stinger_120bpm" ID="{FD0C5EDB-B3BF-474A-BCEC-DC1B3EF6DD50}" ShortID="927751703">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{46C6C667-D060-409C-BAF3-FD0452B9976C}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<Transition Name="Root" ID="{8249E2EA-2077-4422-ADD0-BF137A573E05}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+												</Transition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SuperGem_Stinger_120bpm" ID="{AA1E622C-4CC4-4883-88FF-88D1D0BEFB8F}">
+											<Language>SFX</Language>
+											<AudioFile>SuperGem_Stinger_120bpm.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="449086290"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<TrackSequence Name="" ID="{D8EC7DAD-3018-4B78-81B1-0CBB1C1A309F}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<AudioClip Name="SuperGem_Stinger_120bpm" ID="{54F12E35-2EF8-4E17-941F-FAC92444C230}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="4978.38541666667"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="SuperGem_Stinger_120bpm" ID="{AA1E622C-4CC4-4883-88FF-88D1D0BEFB8F}"/>
+														</AudioClip>
+													</ObjectList>
+												</ObjectLists>
+											</TrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</Track>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Cue Name="Entry Cue" ID="{D86B1917-00C6-4BAB-A75C-29259C5F284C}"/>
+									<Cue Name="Exit Cue" ID="{BC061039-9ECB-4313-A50B-CED20C3FECF1}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="1"/>
+										</PropertyList>
+									</Cue>
+								</ObjectList>
+							</ObjectLists>
+						</Segment>
+					</ChildrenList>
+				</Folder>
+				<MusicPlaylistContainer Name="Vertical" ID="{FB1BB986-9F80-4968-BA97-FB5D46D10C67}" ShortID="959021788">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{12072F67-82D4-4568-90AC-C929E4369267}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{46C6C667-D060-409C-BAF3-FD0452B9976C}"/>
+						</Reference>
+						<Reference Name="PlaylistRoot">
+							<Custom>
+								<MusicPlaylistItem Name="" ID="{FA2FB6D1-0182-4F94-A3EA-743CD58A1A4B}" ShortID="652938987">
+									<PropertyList>
+										<Property Name="LoopCount" Type="int16" Value="0"/>
+										<Property Name="PlayMode" Type="int16" Value="1"/>
+									</PropertyList>
+									<ChildrenList>
+										<MusicPlaylistItem Name="" ID="{8623E2E2-5496-4977-884A-31AD96A25265}" ShortID="948776162">
+											<PropertyList>
+												<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Segment">
+													<ObjectRef Name="Vertical" ID="{C291BD37-A362-4A77-A020-0710C0A18EAA}" WorkUnitID="{492BBB22-D3E8-4B24-8198-E78CFD116958}"/>
+												</Reference>
+											</ReferenceList>
+										</MusicPlaylistItem>
+									</ChildrenList>
+								</MusicPlaylistItem>
+							</Custom>
+						</Reference>
+						<Reference Name="TransitionRoot">
+							<Custom>
+								<Transition Name="Root" ID="{7C46320F-7DEA-4B66-A761-B2D04FAD9A48}">
+									<PropertyList>
+										<Property Name="IsFolder" Type="bool" Value="True"/>
+									</PropertyList>
+									<ChildrenList>
+										<Transition Name="Transition" ID="{1C64D8FF-81E5-457C-AA05-EF12D4DE8ECC}"/>
+									</ChildrenList>
+								</Transition>
+							</Custom>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Segment Name="Vertical" ID="{C291BD37-A362-4A77-A020-0710C0A18EAA}" ShortID="196861280">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="37348.3333333333"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{12072F67-82D4-4568-90AC-C929E4369267}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{46C6C667-D060-409C-BAF3-FD0452B9976C}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Track Name="Bass_120bpm_44_16M_P0" ID="{32968985-2E89-4ECA-91C0-A3D12DC35F2A}" ShortID="269159231">
+									<PropertyList>
+										<Property Name="TrackType" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{46C6C667-D060-409C-BAF3-FD0452B9976C}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<Transition Name="Root" ID="{469EC4E5-66AF-41D6-9118-110A7E8BDB66}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+												</Transition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Bass_120bpm_44_16M_P0" ID="{EAD2127A-6179-41C7-93AD-DA56D8F9BB44}">
+											<Language>SFX</Language>
+											<AudioFile>Bass_120bpm_44_16M_P0.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="622251366"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<TrackSequence Name="" ID="{3F3D69EE-FDA4-4616-94CA-B219A050A646}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<AudioClip Name="Bass_120bpm_44_16M_P0" ID="{9148D622-60B1-42CA-834B-01FC8B9504E0}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="34186.9375"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="Bass_120bpm_44_16M_P0" ID="{EAD2127A-6179-41C7-93AD-DA56D8F9BB44}"/>
+														</AudioClip>
+													</ObjectList>
+												</ObjectLists>
+											</TrackSequence>
+											<TrackSequence Name="" ID="{5EEA8B8F-B125-4CC5-9CC1-DCDAD494CB08}"/>
+										</ObjectList>
+									</ObjectLists>
+								</Track>
+								<Track Name="Clarinet_120bpm_44_16M_P0" ID="{96C13C0E-D232-419D-B3DC-BEE03FAF5E32}" ShortID="268517733">
+									<PropertyList>
+										<Property Name="TrackType" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{46C6C667-D060-409C-BAF3-FD0452B9976C}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<Transition Name="Root" ID="{DC07CA64-B534-4767-96CF-EA9B6740D18A}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+												</Transition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Clarinet_120bpm_44_16M_P0" ID="{BD1AE48A-4985-4BB1-AB4B-8A6C8D3F487F}">
+											<Language>SFX</Language>
+											<AudioFile>Clarinet_120bpm_44_16M_P0.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="599054361"/>
+											</MediaIDList>
+										</AudioFileSource>
+										<AudioFileSource Name="Guitar1_120bpm_44_16M_P0" ID="{E097F8EB-13F3-4521-8E42-1C43686332DF}">
+											<Language>SFX</Language>
+											<AudioFile>Guitar1_120bpm_44_16M_P0.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="28616752"/>
+											</MediaIDList>
+										</AudioFileSource>
+										<AudioFileSource Name="Guitar2_120bpm_44_16M_P0" ID="{D52F3049-AD09-48F3-A532-80082E198104}">
+											<Language>SFX</Language>
+											<AudioFile>Guitar2_120bpm_44_16M_P0.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1045034050"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<TrackSequence Name="" ID="{E5DDC7F2-6FA8-477E-8261-AFD659D78702}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<AudioClip Name="Clarinet_120bpm_44_16M_P0" ID="{6ED7347C-8129-4396-80BA-AD622771CCC0}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="34142.3020833333"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="Clarinet_120bpm_44_16M_P0" ID="{BD1AE48A-4985-4BB1-AB4B-8A6C8D3F487F}"/>
+														</AudioClip>
+													</ObjectList>
+												</ObjectLists>
+											</TrackSequence>
+											<TrackSequence Name="" ID="{EE5451DA-CC1D-432C-9D00-0299C5AB1533}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<AudioClip Name="Guitar1_120bpm_44_16M_P0" ID="{CA678946-079F-4DE5-B683-060729FDFEF3}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="35829.6666666667"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="Guitar1_120bpm_44_16M_P0" ID="{E097F8EB-13F3-4521-8E42-1C43686332DF}"/>
+														</AudioClip>
+													</ObjectList>
+												</ObjectLists>
+											</TrackSequence>
+											<TrackSequence Name="" ID="{E82D2629-6C79-4026-97AA-5BDC81C82CF3}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<AudioClip Name="Guitar2_120bpm_44_16M_P0" ID="{9FFAE1E0-1DA1-496E-A5CD-302FB2DC4EFC}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="35826.6354166667"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="Guitar2_120bpm_44_16M_P0" ID="{D52F3049-AD09-48F3-A532-80082E198104}"/>
+														</AudioClip>
+													</ObjectList>
+												</ObjectLists>
+											</TrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</Track>
+								<Track Name="Drums_120bpm_44_16M_P0" ID="{6FB95852-E740-4515-9B84-D66F4A79E760}" ShortID="852551063">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{46C6C667-D060-409C-BAF3-FD0452B9976C}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<Transition Name="Root" ID="{D0C13437-ECA0-42FF-B379-7787D2249184}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+												</Transition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Drums_120bpm_44_16M_P0" ID="{D3374E0E-2367-40B3-A4BD-C9774CC7C700}">
+											<Language>SFX</Language>
+											<AudioFile>Drums_120bpm_44_16M_P0.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="734171080"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<TrackSequence Name="" ID="{6E76144F-1849-4AAF-B068-14EFA0DF2D63}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<AudioClip Name="Drums_120bpm_44_16M_P0" ID="{CE198358-AF04-438B-B0EE-7A483561D48E}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="35376.8958333333"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="Drums_120bpm_44_16M_P0" ID="{D3374E0E-2367-40B3-A4BD-C9774CC7C700}"/>
+														</AudioClip>
+													</ObjectList>
+												</ObjectLists>
+											</TrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</Track>
+								<Track Name="Synth_120bpm_44_16M_P0" ID="{CF896333-36A0-45A9-8E62-2B8DCE2289D4}" ShortID="955960187">
+									<PropertyList>
+										<Property Name="TrackType" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{46C6C667-D060-409C-BAF3-FD0452B9976C}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<Transition Name="Root" ID="{5C0DE6FF-9EE4-4483-A7CF-1E425E228580}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+												</Transition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Synth_120bpm_44_16M_P0" ID="{F75F5D19-BD36-4C68-A3E6-5B4E70BD42DF}">
+											<Language>SFX</Language>
+											<AudioFile>Synth_120bpm_44_16M_P0.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="609871954"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<TrackSequence Name="" ID="{C6367D5B-867B-4EC9-8577-E854C8DBA6A6}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<AudioClip Name="Synth_120bpm_44_16M_P0" ID="{D13BE4B2-6438-4F52-B343-B69A033BBB7C}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="37348.3333333333"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="Synth_120bpm_44_16M_P0" ID="{F75F5D19-BD36-4C68-A3E6-5B4E70BD42DF}"/>
+														</AudioClip>
+													</ObjectList>
+												</ObjectLists>
+											</TrackSequence>
+											<TrackSequence Name="" ID="{24629D8B-3C00-4E53-B090-4ECCA9AD5CB0}"/>
+										</ObjectList>
+									</ObjectLists>
+								</Track>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Cue Name="Entry Cue" ID="{26B71BEE-1F94-430F-B104-F78B5D98E822}"/>
+									<Cue Name="Exit Cue" ID="{922AAB33-3DE6-4374-8DC3-92771C2DDDDF}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="1"/>
+											<Property Name="TimeMs" Type="Real64" Value="32000"/>
+										</PropertyList>
+									</Cue>
+								</ObjectList>
+							</ObjectLists>
+						</Segment>
+					</ChildrenList>
+					<ObjectLists>
+						<ObjectList Name="Stingers">
+							<Stinger Name="" ID="{94B06687-16A7-431A-89D4-E325607DE4F2}">
+								<PropertyList>
+									<Property Name="PlaySegmentAt" Type="int16" Value="3"/>
+								</PropertyList>
+								<ReferenceList>
+									<Reference Name="Segment">
+										<ObjectRef Name="SuperGem_Stinger_120bpm" ID="{2D83AADF-0A9C-4342-89A9-C59E1FDDE588}" WorkUnitID="{492BBB22-D3E8-4B24-8198-E78CFD116958}"/>
+									</Reference>
+									<Reference Name="Trigger">
+										<ObjectRef Name="coin" ID="{0FDE2AA4-E792-46E0-BF7C-0B8F2775E651}" WorkUnitID="{6199098C-1EB4-46D9-8A52-F91CEA3FF179}"/>
+									</Reference>
+								</ReferenceList>
+							</Stinger>
+							<Stinger Name="" ID="{F4C8229F-2DBB-43D5-9B4C-72F9A5A5F78D}">
+								<PropertyList>
+									<Property Name="PlaySegmentAt" Type="int16" Value="3"/>
+								</PropertyList>
+								<ReferenceList>
+									<Reference Name="Segment">
+										<ObjectRef Name="Gem_Stinger_120bpm" ID="{78CAA02C-7153-48B6-8EE0-8B5A53D549E2}" WorkUnitID="{492BBB22-D3E8-4B24-8198-E78CFD116958}"/>
+									</Reference>
+									<Reference Name="Trigger">
+										<ObjectRef Name="kill" ID="{FE3BEBCD-F9B4-4090-B22C-EEE34F0E63DA}" WorkUnitID="{6199098C-1EB4-46D9-8A52-F91CEA3FF179}"/>
+									</Reference>
+								</ReferenceList>
+							</Stinger>
+						</ObjectList>
+					</ObjectLists>
+				</MusicPlaylistContainer>
+			</ChildrenList>
+		</WorkUnit>
+	</Containers>
+</WwiseDocument>

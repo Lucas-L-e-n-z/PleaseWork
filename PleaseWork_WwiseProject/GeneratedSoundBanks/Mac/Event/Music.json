@@ -1,0 +1,145 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "3991942870",
+    "Type": "Event",
+    "GUID": "{F4BA481E-D7FE-484C-A5E2-1D91591BEE78}",
+    "Language": "SFX",
+    "Hash": "{3FBF2FF4-C9A9-340D-82EC-D1333098EB62}",
+    "ObjectPath": "Music",
+    "ShortName": "Music",
+    "Path": "Event/Music.bnk",
+    "Media": [
+     {
+      "Id": "28616752",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Guitar1_120bpm_44_16M_P0.wav",
+      "Path": "Media/28616752.wem",
+      "CachePath": "AD/{AD9357C6-9504-C2F0-5BDE-7C7B485CCA86}.wem"
+     },
+     {
+      "Id": "135554307",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Gem_Stinger_120bpm.wav",
+      "Path": "Media/135554307.wem",
+      "CachePath": "4E/{4E00F175-5A26-EC18-463B-0F6433C0F7C5}.wem"
+     },
+     {
+      "Id": "449086290",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "SuperGem_Stinger_120bpm.wav",
+      "Path": "Media/449086290.wem",
+      "CachePath": "5B/{5BF0C6D3-CAD7-EBB7-0902-E3259F855BAC}.wem"
+     },
+     {
+      "Id": "599054361",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Clarinet_120bpm_44_16M_P0.wav",
+      "Path": "Media/599054361.wem",
+      "CachePath": "FA/{FA3640F2-90AB-DD02-991F-11522501ECD7}.wem"
+     },
+     {
+      "Id": "609871954",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Synth_120bpm_44_16M_P0.wav",
+      "Path": "Media/609871954.wem",
+      "CachePath": "9A/{9ADC0E25-5CA0-7B6E-4A7A-5EE0268FDEA3}.wem"
+     },
+     {
+      "Id": "622251366",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Bass_120bpm_44_16M_P0.wav",
+      "Path": "Media/622251366.wem",
+      "CachePath": "C7/{C7B8C783-E29B-4161-09B7-C3D1E8A983D3}.wem"
+     },
+     {
+      "Id": "734171080",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Drums_120bpm_44_16M_P0.wav",
+      "Path": "Media/734171080.wem",
+      "CachePath": "82/{82FC93E5-C34D-A6A4-1164-53B898E71370}.wem"
+     },
+     {
+      "Id": "1045034050",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Guitar2_120bpm_44_16M_P0.wav",
+      "Path": "Media/1045034050.wem",
+      "CachePath": "E0/{E043D476-1877-2645-F27C-ECE0E57FC0B8}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3991942870",
+      "Name": "Music",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music",
+      "GUID": "{F4BA481E-D7FE-484C-A5E2-1D91591BEE78}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "28616752"
+       },
+       {
+        "Id": "135554307"
+       },
+       {
+        "Id": "449086290"
+       },
+       {
+        "Id": "599054361"
+       },
+       {
+        "Id": "609871954"
+       },
+       {
+        "Id": "622251366"
+       },
+       {
+        "Id": "734171080"
+       },
+       {
+        "Id": "1045034050"
+       }
+      ]
+     }
+    ],
+    "Triggers": [
+     {
+      "Id": "2030840469",
+      "Name": "kill",
+      "ObjectPath": "\\Triggers\\Default Work Unit\\kill",
+      "GUID": "{FE3BEBCD-F9B4-4090-B22C-EEE34F0E63DA}"
+     },
+     {
+      "Id": "3603273110",
+      "Name": "coin",
+      "ObjectPath": "\\Triggers\\Default Work Unit\\coin",
+      "GUID": "{0FDE2AA4-E792-46E0-BF7C-0B8F2775E651}"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{0F03E244-5AFC-766E-8C83-9EF93DA32EE9}"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "3603273110",
+    "Type": "Event",
+    "GUID": "{9889E733-B73C-4DC0-A743-DE40643986FB}",
+    "Language": "SFX",
+    "Hash": "{0BEA93FA-7FCA-66AD-0C71-EED862DD8356}",
+    "ObjectPath": "Coin",
+    "ShortName": "Coin",
+    "Path": "Event/Coin.bnk",
+    "Events": [
+     {
+      "Id": "3603273110",
+      "Name": "Coin",
+      "ObjectPath": "\\Events\\Default Work Unit\\Coin",
+      "GUID": "{9889E733-B73C-4DC0-A743-DE40643986FB}",
+      "MaxAttenuation": "0",
+      "MaxAttenuationType": "Finite",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "ActionTrigger": [
+       {
+        "Id": "3603273110",
+        "Name": "coin",
+        "ObjectPath": "\\Triggers\\Default Work Unit\\coin",
+        "GUID": "{0FDE2AA4-E792-46E0-BF7C-0B8F2775E651}"
+       }
+      ]
+     }
+    ],
+    "Triggers": [
+     {
+      "Id": "3603273110",
+      "Name": "coin",
+      "ObjectPath": "\\Triggers\\Default Work Unit\\coin",
+      "GUID": "{0FDE2AA4-E792-46E0-BF7C-0B8F2775E651}"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{92B3764E-E42E-346F-101B-C5B3511A6122}"
+ }
+}

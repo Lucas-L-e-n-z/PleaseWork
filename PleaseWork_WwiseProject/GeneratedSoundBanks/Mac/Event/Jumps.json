@@ -1,0 +1,73 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "1071740888",
+    "Type": "Event",
+    "GUID": "{EA9502C6-5947-4F34-BBD8-B3805BAA93F1}",
+    "Language": "SFX",
+    "Hash": "{EA8CE8E9-58E7-E8A5-DD0A-B6259D9D71E8}",
+    "ObjectPath": "Jumps",
+    "ShortName": "Jumps",
+    "Path": "Event/Jumps.bnk",
+    "Media": [
+     {
+      "Id": "144105342",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Jump3.wav",
+      "Path": "Media/144105342.wem",
+      "CachePath": "89/{8930334B-4FB9-3420-7F01-63883C873EB7}.wem"
+     },
+     {
+      "Id": "481450755",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Jump2.wav",
+      "Path": "Media/481450755.wem",
+      "CachePath": "71/{71AF1BA8-F0FD-AB87-C8B1-5772B9B8E290}.wem"
+     },
+     {
+      "Id": "1053197490",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Jump1.wav",
+      "Path": "Media/1053197490.wem",
+      "CachePath": "61/{61551C86-DE43-0F25-1744-2B122D8E5105}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1071740888",
+      "Name": "Jumps",
+      "ObjectPath": "\\Events\\Default Work Unit\\Jumps",
+      "GUID": "{EA9502C6-5947-4F34-BBD8-B3805BAA93F1}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "0.17110561",
+      "DurationMax": "0.7548492",
+      "MediaRefs": [
+       {
+        "Id": "144105342"
+       },
+       {
+        "Id": "481450755"
+       },
+       {
+        "Id": "1053197490"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{281E4F95-7694-4B8B-BBAB-74A877365DCC}"
+ }
+}

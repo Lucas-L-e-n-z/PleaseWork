@@ -1,0 +1,49 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "3841200954",
+    "Type": "Event",
+    "GUID": "{616740DF-52B6-4CAE-9ED6-07E80A103355}",
+    "Language": "SFX",
+    "Hash": "{19FBAFF8-9231-18FA-3277-027F27F9E83F}",
+    "ObjectPath": "Fireball",
+    "ShortName": "Fireball",
+    "Path": "Event/Fireball.bnk",
+    "Media": [
+     {
+      "Id": "449874919",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "FireGemFiring.wav",
+      "Path": "Media/449874919.wem",
+      "CachePath": "3A/{3A8E6EF4-54BF-8F06-4425-B18588706C4C}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3841200954",
+      "Name": "Fireball",
+      "ObjectPath": "\\Events\\Default Work Unit\\Fireball",
+      "GUID": "{616740DF-52B6-4CAE-9ED6-07E80A103355}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "3.46405",
+      "DurationMax": "3.46405",
+      "MediaRefs": [
+       {
+        "Id": "449874919"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{FF2F6C49-EF42-D5AC-D019-3E84A76A102F}"
+ }
+}

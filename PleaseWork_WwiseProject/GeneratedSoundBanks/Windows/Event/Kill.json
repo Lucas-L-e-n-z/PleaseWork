@@ -1,0 +1,50 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "2030840469",
+    "Type": "Event",
+    "GUID": "{ECE54AB7-338A-4806-BED6-751C2BF00FC8}",
+    "Language": "SFX",
+    "Hash": "{BE249D19-5847-8A84-7A68-48F40C7BAEA4}",
+    "ObjectPath": "Kill",
+    "ShortName": "Kill",
+    "Path": "Event/Kill.bnk",
+    "Events": [
+     {
+      "Id": "2030840469",
+      "Name": "Kill",
+      "ObjectPath": "\\Events\\Default Work Unit\\Kill",
+      "GUID": "{ECE54AB7-338A-4806-BED6-751C2BF00FC8}",
+      "MaxAttenuation": "0",
+      "MaxAttenuationType": "Finite",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "ActionTrigger": [
+       {
+        "Id": "2030840469",
+        "Name": "kill",
+        "ObjectPath": "\\Triggers\\Default Work Unit\\kill",
+        "GUID": "{FE3BEBCD-F9B4-4090-B22C-EEE34F0E63DA}"
+       }
+      ]
+     }
+    ],
+    "Triggers": [
+     {
+      "Id": "2030840469",
+      "Name": "kill",
+      "ObjectPath": "\\Triggers\\Default Work Unit\\kill",
+      "GUID": "{FE3BEBCD-F9B4-4090-B22C-EEE34F0E63DA}"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{46B072C7-DC9F-8C32-E3B1-59D088BD74F4}"
+ }
+}

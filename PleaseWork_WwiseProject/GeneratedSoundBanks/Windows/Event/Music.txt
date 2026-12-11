@@ -1,0 +1,7 @@
+Event	ID	Name			Wwise Object Path	Notes
+	3991942870	Music			\Default Work Unit\Music	
+
+Trigger	ID	Name			Wwise Object Path	Notes
+	2030840469	kill			\Default Work Unit\kill	
+	3603273110	coin			\Default Work Unit\coin	
+

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{D27336D7-47DB-40DD-95A2-673088DFA2E8}" SchemaVersion="139">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{D27336D7-47DB-40DD-95A2-673088DFA2E8}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Music" ID="{F4BA481E-D7FE-484C-A5E2-1D91591BEE78}">
+					<ChildrenList>
+						<Action Name="" ID="{CAE32DA9-C504-4A9A-B852-40352855D3AD}" ShortID="165537259">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="3"/>
+							</PropertyList>
+							<ReferenceList/>
+						</Action>
+						<Action Name="" ID="{6E8F3F4C-C9BD-4E31-9996-98C67FBFA8EA}" ShortID="1033471834">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Vertical" ID="{FB1BB986-9F80-4968-BA97-FB5D46D10C67}" WorkUnitID="{492BBB22-D3E8-4B24-8198-E78CFD116958}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Coin" ID="{9889E733-B73C-4DC0-A743-DE40643986FB}">
+					<ChildrenList>
+						<Action Name="" ID="{86942661-FA86-48AE-B778-E624F2978E3B}" ShortID="53495510">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="35"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="coin" ID="{0FDE2AA4-E792-46E0-BF7C-0B8F2775E651}" WorkUnitID="{6199098C-1EB4-46D9-8A52-F91CEA3FF179}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Jumps" ID="{EA9502C6-5947-4F34-BBD8-B3805BAA93F1}">
+					<ChildrenList>
+						<Action Name="" ID="{5C3196CA-778B-4ECC-B1DE-FE87536753BA}" ShortID="1015588650">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Jump" ID="{C6B0BB87-FB5A-43C0-AC4A-1AB1C0259E6A}" WorkUnitID="{FF5D38B2-1A94-441E-AFE0-583360CDFB79}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Kill" ID="{ECE54AB7-338A-4806-BED6-751C2BF00FC8}">
+					<ChildrenList>
+						<Action Name="" ID="{EB23DDE9-CEC1-4EC8-9A4C-59CF63077E31}" ShortID="531694855">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="35"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="kill" ID="{FE3BEBCD-F9B4-4090-B22C-EEE34F0E63DA}" WorkUnitID="{6199098C-1EB4-46D9-8A52-F91CEA3FF179}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Fireball" ID="{616740DF-52B6-4CAE-9ED6-07E80A103355}">
+					<ChildrenList>
+						<Action Name="" ID="{2F74198C-D427-41EE-B013-7A4D8DB4D850}" ShortID="385474282">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="FireGemFiring" ID="{89D1505E-17B8-4F14-82B1-E72EB400F1EB}" WorkUnitID="{FF5D38B2-1A94-441E-AFE0-583360CDFB79}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Fireball_Hit" ID="{0C816B40-98E9-430C-8FE5-79E90A76741A}">
+					<ChildrenList>
+						<Action Name="" ID="{BD8FD249-2859-4B98-A498-2776020B2CD1}" ShortID="987418778">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="FireGemExplosion" ID="{7FE17916-6B25-40BE-B07B-D2936713930B}" WorkUnitID="{FF5D38B2-1A94-441E-AFE0-583360CDFB79}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Landing" ID="{496D096A-C995-4482-87CD-BC753AEFEF9D}">
+					<ChildrenList>
+						<Action Name="" ID="{2AF6C897-9F50-4824-B75B-B1E495DFADD4}" ShortID="193473040">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Land" ID="{1DE03264-EE06-4AD3-A00D-D6C8C3D371B9}" WorkUnitID="{FF5D38B2-1A94-441E-AFE0-583360CDFB79}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

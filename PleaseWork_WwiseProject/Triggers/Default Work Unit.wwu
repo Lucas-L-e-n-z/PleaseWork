@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{6199098C-1EB4-46D9-8A52-F91CEA3FF179}" SchemaVersion="139">
+	<Triggers>
+		<WorkUnit Name="Default Work Unit" ID="{6199098C-1EB4-46D9-8A52-F91CEA3FF179}" PersistMode="Standalone">
+			<ChildrenList>
+				<Trigger Name="kill" ID="{FE3BEBCD-F9B4-4090-B22C-EEE34F0E63DA}"/>
+				<Trigger Name="coin" ID="{0FDE2AA4-E792-46E0-BF7C-0B8F2775E651}"/>
+			</ChildrenList>
+		</WorkUnit>
+	</Triggers>
+</WwiseDocument>

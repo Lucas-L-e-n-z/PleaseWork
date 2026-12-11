@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	2030840469	Kill			\Default Work Unit\Kill	
+

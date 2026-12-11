@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{FF5D38B2-1A94-441E-AFE0-583360CDFB79}" SchemaVersion="139">
+	<Containers>
+		<WorkUnit Name="Default Work Unit" ID="{FF5D38B2-1A94-441E-AFE0-583360CDFB79}" PersistMode="Standalone">
+			<ChildrenList>
+				<RandomSequenceContainer Name="Jump" ID="{C6B0BB87-FB5A-43C0-AC4A-1AB1C0259E6A}" ShortID="534515672">
+					<PropertyList>
+						<Property Name="Pitch" Type="int32">
+							<ModifierList>
+								<ModifierInfo>
+									<Modifier Name="" ID="{548B4A21-7C76-469C-B997-862D599CC301}">
+										<PropertyList>
+											<Property Name="Enabled" Type="bool" Value="True"/>
+											<Property Name="Max" Type="Real64" Value="300"/>
+											<Property Name="Min" Type="Real64" Value="-300"/>
+										</PropertyList>
+									</Modifier>
+								</ModifierInfo>
+							</ModifierList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{12072F67-82D4-4568-90AC-C929E4369267}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{46C6C667-D060-409C-BAF3-FD0452B9976C}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Jump1" ID="{946726C5-D530-4D97-B125-F0905D65D0EA}" ShortID="808565684">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{12072F67-82D4-4568-90AC-C929E4369267}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{46C6C667-D060-409C-BAF3-FD0452B9976C}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Jump1" ID="{7A2D4FD3-7CB6-4520-8502-5E2934047F77}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.11154"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="1.3929"/>
+										<Property Name="TrimEnd" Type="Real64" Value="1.8597"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Jump1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1053197490"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Jump1" ID="{7A2D4FD3-7CB6-4520-8502-5E2934047F77}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Jump2" ID="{1FAFCB13-F27F-4768-BD64-FA7CE3E1DB55}" ShortID="389129888">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{12072F67-82D4-4568-90AC-C929E4369267}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{46C6C667-D060-409C-BAF3-FD0452B9976C}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Jump2" ID="{390F7C3F-599E-41CA-9006-6E77E80E882E}">
+									<PropertyList>
+										<Property Name="FadeInDuration" Type="Real64" Value="0.02392"/>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.13033"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="1.5249"/>
+										<Property Name="TrimEnd" Type="Real64" Value="2.15965"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Jump2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="481450755"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Jump2" ID="{390F7C3F-599E-41CA-9006-6E77E80E882E}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Jump3" ID="{3E5FFD4F-421D-49B8-BD6A-7B138A564584}" ShortID="1582874">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{12072F67-82D4-4568-90AC-C929E4369267}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{46C6C667-D060-409C-BAF3-FD0452B9976C}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Jump3" ID="{888912DB-5767-4FBD-B1A0-72C87A207C8B}">
+									<PropertyList>
+										<Property Name="FadeInDuration" Type="Real64" Value="0.01516"/>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.02818"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="1.10699"/>
+										<Property Name="TrimEnd" Type="Real64" Value="1.31047"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Jump3.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="144105342"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Jump3" ID="{888912DB-5767-4FBD-B1A0-72C87A207C8B}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="Land" ID="{1DE03264-EE06-4AD3-A00D-D6C8C3D371B9}" ShortID="41646925">
+					<PropertyList>
+						<Property Name="Pitch" Type="int32">
+							<ModifierList>
+								<ModifierInfo>
+									<Modifier Name="" ID="{64A4AEDA-8141-45FD-8CF2-E97CD06E3A59}">
+										<PropertyList>
+											<Property Name="Enabled" Type="bool" Value="True"/>
+											<Property Name="Max" Type="Real64" Value="100"/>
+											<Property Name="Min" Type="Real64" Value="-100"/>
+										</PropertyList>
+									</Modifier>
+								</ModifierInfo>
+							</ModifierList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{12072F67-82D4-4568-90AC-C929E4369267}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{46C6C667-D060-409C-BAF3-FD0452B9976C}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Land1" ID="{BD816C7D-F8A7-4A57-A48A-D0A04E46D817}" ShortID="364500622">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{12072F67-82D4-4568-90AC-C929E4369267}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{46C6C667-D060-409C-BAF3-FD0452B9976C}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Land1" ID="{56297109-1DB5-46BF-BB10-FF3CDE79C311}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.43523"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="1.42877"/>
+										<Property Name="TrimEnd" Type="Real64" Value="2.17198"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Land1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="441043836"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Land1" ID="{56297109-1DB5-46BF-BB10-FF3CDE79C311}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Land2" ID="{C1C5961E-CE0A-4DDB-A50A-C392A6041F0B}" ShortID="926471465">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{12072F67-82D4-4568-90AC-C929E4369267}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{46C6C667-D060-409C-BAF3-FD0452B9976C}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Land2" ID="{CB4BDA32-B5FF-4F4D-9E40-64EC3E84AC93}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.40044"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="1.46358"/>
+										<Property Name="TrimEnd" Type="Real64" Value="2.2249"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Land2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="30572355"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Land2" ID="{CB4BDA32-B5FF-4F4D-9E40-64EC3E84AC93}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Land3" ID="{AA354A9E-4B5C-477B-A7B2-3DD6FF79F2CB}" ShortID="811733140">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{12072F67-82D4-4568-90AC-C929E4369267}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{46C6C667-D060-409C-BAF3-FD0452B9976C}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Land3" ID="{D9FEFE9A-8E6A-413C-A3F1-72BA59F3754D}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.4905"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="1.09872"/>
+										<Property Name="TrimEnd" Type="Real64" Value="2.00397"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Land3.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="879793262"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Land3" ID="{D9FEFE9A-8E6A-413C-A3F1-72BA59F3754D}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<Sound Name="FireGemFiring" ID="{89D1505E-17B8-4F14-82B1-E72EB400F1EB}" ShortID="236318810">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-1</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{12072F67-82D4-4568-90AC-C929E4369267}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{46C6C667-D060-409C-BAF3-FD0452B9976C}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="FireGemFiring" ID="{E9D06F83-F4FD-4064-B66D-6CB13431AE8F}">
+							<PropertyList>
+								<Property Name="FadeOutDuration" Type="Real64" Value="0.50616"/>
+								<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+								<Property Name="TrimBegin" Type="Real64" Value="0.05472"/>
+								<Property Name="TrimEnd" Type="Real64" Value="3.51877"/>
+							</PropertyList>
+							<Language>SFX</Language>
+							<AudioFile>FireGemFiring.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="449874919"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="FireGemFiring" ID="{E9D06F83-F4FD-4064-B66D-6CB13431AE8F}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="FireGemExplosion" ID="{7FE17916-6B25-40BE-B07B-D2936713930B}" ShortID="793308570">
+					<PropertyList>
+						<Property Name="Pitch" Type="int32">
+							<ValueList>
+								<Value>-1130</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{12072F67-82D4-4568-90AC-C929E4369267}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{46C6C667-D060-409C-BAF3-FD0452B9976C}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="FireGemExplosion" ID="{7100B7FE-6436-4FE4-AC49-D1D58034A873}">
+							<PropertyList>
+								<Property Name="FadeOutDuration" Type="Real64" Value="0.10378"/>
+								<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+								<Property Name="TrimBegin" Type="Real64" Value="0.01564"/>
+								<Property Name="TrimEnd" Type="Real64" Value="0.55131"/>
+							</PropertyList>
+							<Language>SFX</Language>
+							<AudioFile>FireGemExplosion.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="40920295"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="FireGemExplosion" ID="{7100B7FE-6436-4FE4-AC49-D1D58034A873}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+			</ChildrenList>
+		</WorkUnit>
+	</Containers>
+</WwiseDocument>

@@ -1,0 +1,73 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "2548270042",
+    "Type": "Event",
+    "GUID": "{496D096A-C995-4482-87CD-BC753AEFEF9D}",
+    "Language": "SFX",
+    "Hash": "{2331E2BD-8A7C-260E-5499-34332AB7FC7D}",
+    "ObjectPath": "Landing",
+    "ShortName": "Landing",
+    "Path": "Event/Landing.bnk",
+    "Media": [
+     {
+      "Id": "30572355",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Land2.wav",
+      "Path": "Media/30572355.wem",
+      "CachePath": "4B/{4BA8E1E4-01C5-CFCF-6EDE-7707CE3759F6}.wem"
+     },
+     {
+      "Id": "441043836",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Land1.wav",
+      "Path": "Media/441043836.wem",
+      "CachePath": "AF/{AFD18316-40F8-1C46-D589-A648E6556BF3}.wem"
+     },
+     {
+      "Id": "879793262",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Land3.wav",
+      "Path": "Media/879793262.wem",
+      "CachePath": "D8/{D884F341-1BFF-A314-D00C-21B2D0A1113B}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2548270042",
+      "Name": "Landing",
+      "ObjectPath": "\\Events\\Default Work Unit\\Landing",
+      "GUID": "{496D096A-C995-4482-87CD-BC753AEFEF9D}",
+      "MaxAttenuationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "0.7014968",
+      "DurationMax": "0.959079",
+      "MediaRefs": [
+       {
+        "Id": "30572355"
+       },
+       {
+        "Id": "441043836"
+       },
+       {
+        "Id": "879793262"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{149907E8-764C-346B-3C7A-FD1384B75E45}"
+ }
+}
