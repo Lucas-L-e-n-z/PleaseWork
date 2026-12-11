@@ -10,7 +10,7 @@
     "Type": "Event",
     "GUID": "{496D096A-C995-4482-87CD-BC753AEFEF9D}",
     "Language": "SFX",
-    "Hash": "{2331E2BD-8A7C-260E-5499-34332AB7FC7D}",
+    "Hash": "{7D05624D-8E8E-491D-DAB9-885F789C848E}",
     "ObjectPath": "Landing",
     "ShortName": "Landing",
     "Path": "Event/Landing.bnk",
@@ -68,6 +68,6 @@
     ]
    }
   ],
-  "FileHash": "{B80E004B-69AF-6B00-F640-E74BB161AAE1}"
+  "FileHash": "{C2903F2A-A2A4-4FDA-6200-0A88A5B544D0}"
  }
 }
